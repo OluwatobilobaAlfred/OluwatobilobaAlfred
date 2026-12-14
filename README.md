@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there! 👋
 I'm new here, and I'm so excited cos I'm up for great things here!🤭\
 🔭 I’m currently working on a django built ERP system for print-tech\
 📫 How to reach me: I'll share soon!\
